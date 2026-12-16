@@ -1,29 +1,46 @@
-# Keil build artifacts
+# C / Make 编译产物
+*.o
+*.a
+*.so
+*.out
+hello
+
+# 调试产物
+*.dSYM/
+core
+vgcore.*
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+
+# Keil / MDK 编译产物
 Objects/
 Object/
 Listings/
 Listing/
 DebugConfig/
 *.uvguix.*
-*.o
-*.d
-*.crf
 *.axf
 *.lst
 *.map
+*.bak
+*.dep
+*.crf
 *.hex
 *.bin
 
-# Editors / OS
-.vscode/
-.idea/
-Thumbs.db
-Desktop.ini
+# Makefile 自动生成的依赖文件（-MMD -MP）
+*.d
 
-# Media
+# 媒体
 *.mp4
 *.avi
 *.mov
-*.png
-*.jpg
-*.jpeg
+
+# 本机私有文档（在家目录 ~/SETUP.md，不进仓库）
+SETUP.md
