@@ -1,0 +1,29 @@
+# Keil build artifacts
+Objects/
+Object/
+Listings/
+Listing/
+DebugConfig/
+*.uvguix.*
+*.o
+*.d
+*.crf
+*.axf
+*.lst
+*.map
+*.hex
+*.bin
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Media
+*.mp4
+*.avi
+*.mov
+*.png
+*.jpg
+*.jpeg
